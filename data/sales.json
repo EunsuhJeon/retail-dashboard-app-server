@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1768276068545,
+    "date": "2026-01-13T03:47:48.545Z",
+    "items": [
+      {
+        "id": 7,
+        "name": "Mechanical Keyboard",
+        "quantity": 1,
+        "price": 149.99
+      }
+    ],
+    "totalAmount": 149.99
+  },
+  {
+    "id": 1768424480900,
+    "date": "2026-01-14T21:01:20.900Z",
+    "items": [
+      {
+        "id": 1,
+        "name": "Premium Laptop Pro",
+        "quantity": 1,
+        "price": 1299.99
+      },
+      {
+        "id": 3,
+        "name": "Wireless Headphones",
+        "quantity": 1,
+        "price": 249.99
+      }
+    ],
+    "totalAmount": 1549.98
+  }
+]
