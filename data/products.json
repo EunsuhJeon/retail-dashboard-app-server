@@ -5,7 +5,7 @@
     "price": 1299.99,
     "stock": 14,
     "category": "Electronics",
-    "image": "",
+    "image": "/images/products/laptop.jpeg",
     "description": "High-performance laptop with 16GB RAM, 512GB SSD, and Intel i7 processor. Perfect for professionals and content creators.",
     "rating": 4.666666666666667,
     "reviews": [
@@ -38,7 +38,7 @@
     "price": 899.99,
     "stock": 8,
     "category": "Electronics",
-    "image": "/images/products/photo-1741061963569-9d0ef54d10d2.jpeg",
+    "image": "/images/products/phone.jpeg",
     "description": "Latest generation smartphone with 5G connectivity, 128GB storage, and professional-grade camera system.",
     "rating": 5,
     "reviews": [
@@ -64,7 +64,7 @@
     "price": 249.99,
     "stock": 24,
     "category": "Audio",
-    "image": "",
+    "image": "/images/products/headphones.jpeg",
     "description": "Premium noise-canceling headphones with 30-hour battery life and superior sound quality.",
     "rating": 4.6,
     "reviews": [
@@ -90,7 +90,7 @@
     "price": 1499.99,
     "stock": 5,
     "category": "Photography",
-    "image": "",
+    "image": "/images/products/camera.jpeg",
     "description": "Professional mirrorless camera with 24MP sensor, 4K video, and weather-sealed body.",
     "rating": 3,
     "reviews": [
@@ -116,7 +116,7 @@
     "price": 399.99,
     "stock": 12,
     "category": "Wearables",
-    "image": "",
+    "image": "/images/products/watch.jpg",
     "description": "Advanced fitness tracking, GPS, heart rate monitor, and 7-day battery life. Water resistant up to 50m.",
     "rating": 4.4,
     "reviews": [
@@ -135,7 +135,7 @@
     "price": 799.99,
     "stock": 0,
     "category": "Electronics",
-    "image": "",
+    "image": "/images/products/tablet.jpeg",
     "description": "11-inch display, powerful processor, and all-day battery. Perfect for work and entertainment.",
     "rating": 4.7,
     "reviews": []
@@ -146,7 +146,7 @@
     "price": 149.99,
     "stock": 29,
     "category": "Accessories",
-    "image": "",
+    "image": "/images/products/keyboard.jpeg",
     "description": "RGB backlit mechanical keyboard with customizable switches. Built for gaming and productivity.",
     "rating": 4.3,
     "reviews": [
@@ -165,7 +165,7 @@
     "price": 79.99,
     "stock": 0,
     "category": "Accessories",
-    "image": "",
+    "image": "/images/products/mouse.jpeg",
     "description": "High-precision optical sensor, programmable buttons, and ergonomic design. 16000 DPI.",
     "rating": 4.5,
     "reviews": [
