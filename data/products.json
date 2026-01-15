@@ -133,7 +133,7 @@
     "id": 6,
     "name": "Tablet Pro 11",
     "price": 799.99,
-    "stock": 0,
+    "stock": 1,
     "category": "Electronics",
     "image": "/images/products/tablet.jpeg",
     "description": "11-inch display, powerful processor, and all-day battery. Perfect for work and entertainment.",

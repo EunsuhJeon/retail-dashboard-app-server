@@ -95,4 +95,53 @@ router.post('/:id/reviews', (req, res) => {
   }
 });
 
+// Update product stock
+router.patch('/:id/stock', (req, res) => {
+  try {
+    const { quantity } = req.body;
+    const productId = parseInt(req.params.id);
+
+    // Validate input
+    if (quantity === undefined || quantity === null) {
+      return res.status(400).json({ error: 'Quantity is required' });
+    }
+    if (typeof quantity !== 'number' || !Number.isInteger(quantity)) {
+      return res.status(400).json({ error: 'Quantity must be an integer' });
+    }
+
+    // Load products
+    const products = readJSONFile('products.json');
+    if (!products) {
+      return res.status(500).json({ error: 'Failed to load products' });
+    }
+
+    // Find product
+    const productIndex = products.findIndex((p) => p.id === productId);
+    if (productIndex === -1) {
+      return res.status(404).json({ error: 'Product not found' });
+    }
+
+    const product = products[productIndex];
+    const newStock = product.stock + quantity;
+
+    // Validate stock cannot go below 0
+    if (newStock < 0) {
+      return res.status(400).json({ error: 'Stock cannot be negative' });
+    }
+
+    // Update stock
+    products[productIndex].stock = newStock;
+
+    // Save updated products
+    if (writeJSONFile('products.json', products)) {
+      res.json(products[productIndex]);
+    } else {
+      res.status(500).json({ error: 'Failed to update stock' });
+    }
+  } catch (error) {
+    console.error('Error updating stock:', error);
+    res.status(500).json({ error: 'Server error' });
+  }
+});
+
 export default router;
